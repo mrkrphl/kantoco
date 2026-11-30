@@ -88,6 +88,38 @@ Pitch sample only. Not on the homepage list. Shop stills only. See
 Pitch sample only. Not on the homepage list. Facebook stills were a facts
 source only. Zero photos on the page — see `alonday-dental/ATTRIBUTION.md`.
 
+## Kanto Turo-turo (unlisted landing page)
+
+Fictional carinderia. Not on the homepage. See `kanto-turo-turo/ATTRIBUTION.md`.
+
+| File | Source | Author | License |
+| --- | --- | --- | --- |
+| `kanto-turo-turo/hero-pots.jpg` | https://commons.wikimedia.org/wiki/File:Carinderia_Cebu_City_002.jpg | Martin Michlmayr | CC BY-SA 4.0 |
+| `kanto-turo-turo/trays.jpg` | https://commons.wikimedia.org/wiki/File:Carinderia_Cebu_City_006.jpg | Martin Michlmayr | CC BY-SA 4.0 |
+| `kanto-turo-turo/adobo.jpg` | https://commons.wikimedia.org/wiki/File:Adobo_Filipino_style.jpg | Chammy17 | CC BY-SA 4.0 |
+| `kanto-turo-turo/sinigang.jpg` | https://commons.wikimedia.org/wiki/File:Sinigang_na_baboy.jpg | Anne Molina | CC BY-SA 4.0 |
+| `kanto-turo-turo/ginataan.jpg` | https://commons.wikimedia.org/wiki/File:Ginataang_kalabasa_(Philippines).jpg | Obsidian Soul | CC BY-SA 4.0 |
+
+## Corner Salon (unlisted landing page)
+
+Fictional salon. Not on the homepage. See `corner-salon/ATTRIBUTION.md`.
+
+| File | Source | Author | License |
+| --- | --- | --- | --- |
+| `corner-salon/hero-chair.jpg` | https://www.pexels.com/photo/red-armchair-at-hairdresser-9703068/ | Jennifer Latham | Pexels License |
+| `corner-salon/hair.jpg` | https://www.pexels.com/photo/woman-having-a-haircut-3993446/ | cottonbro studio | Pexels License |
+| `corner-salon/stations.jpg` | https://www.pexels.com/photo/leather-chairs-in-front-of-round-mirrors-7750124/ | Max Vakhtbovych | Pexels License |
+
+## Neighborhood Clinic (unlisted landing page)
+
+Fictional clinic. Not on the homepage. See `neighborhood-clinic/ATTRIBUTION.md`.
+
+| File | Source | Author | License |
+| --- | --- | --- | --- |
+| `neighborhood-clinic/hero-waiting.jpg` | https://www.pexels.com/photo/waiting-room-in-a-hospital-8459996/ | Los Muertos Crew | Pexels License |
+| `neighborhood-clinic/chairs.jpg` | Same photo, cropped to the chairs | Los Muertos Crew | Pexels License |
+| `neighborhood-clinic/exam-bed.jpg` | https://www.pexels.com/photo/special-medical-bed-in-medical-cabinet-7789647/ | Ivan Babydov | Pexels License |
+
 ## PediaMed Children's Clinic (unlisted)
 
 Pitch sample only. Not on the homepage list. Maps interiors only, at
