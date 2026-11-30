@@ -66,6 +66,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
         </a>
       </header>
 
+      <div className="lp-scroll">
       <main id="shop">
         <section className="lp-hero" aria-label={shop.name}>
           <div className="lp-hero-photo">
@@ -100,7 +101,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
           </div>
         </section>
 
-        <section className="lp-offer" aria-labelledby="lp-list-title">
+        <section className="lp-offer" id="list" aria-labelledby="lp-list-title">
           <div className="lp-wrap">
             <p className="lp-sample lp-sample-inline">{SAMPLE_LABEL}</p>
             <h2 id="lp-list-title">{shop.listTitle}</h2>
@@ -125,7 +126,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
           </div>
         </section>
 
-        <section className="lp-photos" aria-labelledby="lp-photos-title">
+        <section className="lp-photos" id="photos" aria-labelledby="lp-photos-title">
           <div className="lp-wrap">
             <p className="lp-sample lp-sample-inline">{SAMPLE_LABEL}</p>
             <h2 id="lp-photos-title">Photos</h2>
@@ -150,7 +151,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
           </ul>
         </section>
 
-        <section className="lp-visit" aria-label="Hours and the corner">
+        <section className="lp-visit" id="hours" aria-label="Hours and the corner">
           <div className="lp-wrap lp-visit-grid">
             <div>
               <p className="lp-sample lp-sample-inline">{SAMPLE_LABEL}</p>
@@ -165,7 +166,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
               </dl>
               <p className="lp-hours-note">{shop.hoursNote}</p>
             </div>
-            <div>
+            <div id="corner">
               <h2>The corner</h2>
               <CornerMap shop={shop} />
               <p className="lp-address">
@@ -199,6 +200,7 @@ export function ShopLanding({ shop }: { shop: LandingShop }) {
           <Link href="/">KantoCo</Link>
         </p>
       </footer>
+      </div>
 
       <div className="lp-bottom">
         <p className="lp-bottom-label">{SAMPLE_LABEL}</p>

@@ -17,7 +17,19 @@
   font-family: var(--font-lp-body), "Segoe UI", sans-serif;
   font-size: 1.0625rem;
   line-height: 1.5;
-  padding-bottom: 5.6rem;
+  height: 100svh;
+  max-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+html:has(.lp),
+body:has(.lp) {
+  height: 100%;
+  overflow: hidden;
+  scroll-padding-top: 4rem;
+  scroll-padding-bottom: 6rem;
 }
 
 .lp[data-theme="carinderia"] {
@@ -93,9 +105,9 @@
 }
 
 .lp-top {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 30;
+  flex: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -144,6 +156,21 @@
 .lp-cta:focus-visible,
 .lp a:focus-visible {
   outline-color: var(--accent);
+}
+
+.lp-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-padding-top: 1rem;
+  scroll-padding-bottom: 1.5rem;
+}
+
+.lp-scroll :is(section, h1, h2, h3, p, li, dt, dd, a, footer) {
+  scroll-margin-top: 1rem;
+  scroll-margin-bottom: 1.5rem;
 }
 
 .lp-hero {
@@ -483,11 +510,9 @@
 }
 
 .lp-bottom {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  position: relative;
   z-index: 30;
+  flex: none;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -547,12 +572,15 @@
 @media (min-width: 900px) {
   .lp {
     --pad: 1.75rem;
-    padding-bottom: 5.2rem;
+  }
+
+  .lp-scroll {
+    container-type: size;
   }
 
   .lp-hero {
     grid-template-columns: 1.25fr 0.9fr;
-    min-height: calc(100svh - var(--lp-top));
+    min-height: 100cqh;
   }
 
   .lp-hero-photo {
